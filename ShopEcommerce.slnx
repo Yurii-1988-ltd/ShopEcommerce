@@ -1,0 +1,75 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Admin/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Admin/Services/Admin/Admin.API/Admin.API.csproj" Id="bb401793-97b8-49ce-a8ce-a2d0545f6678" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Admin/Services/Admin/Admin.Application/Admin.Application.csproj" Id="38c477a6-e36d-445d-8952-ba84713037a8" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Admin/Services/Admin/Admin.Domain/Admin.Domain.csproj" Id="e8e34a71-1571-4086-b938-65d728d6812c" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Admin/Services/Admin/Admin.Infrastructure/Admin.Infrastructure.csproj" Id="0f097d9c-c2f9-4251-93af-ed06dbe84abc" />
+  </Folder>
+  <Folder Name="/src/AdminCatalog/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Admin/Services/AdminCatalog/AdminCatalog.API/AdminCatalog.API.csproj" Id="6ad6dc50-6a86-4dec-b898-9fe5e2207363" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Admin/Services/AdminCatalog/AdminCatalog.Application/AdminCatalog.Application.csproj" Id="b5a2151a-961b-4699-abad-7a35509c87e5" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Admin/Services/AdminCatalog/AdminCatalog.Domain/AdminCatalog.Domain.csproj" Id="eb870ac3-0e9c-4daf-9b3b-90690b1e9acc" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Admin/Services/AdminCatalog/AdminCatalog.Infrastructure/AdminCatalog.Infrastructure.csproj" Id="d238ef99-6c41-4d1b-957e-df30d73f446a" />
+  </Folder>
+  <Folder Name="/src/Gateway/">
+    <File Path="src/Gateway/ocelot.Development.json" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Gateway/ApiGateway/ApiGateway.csproj" Id="3d6c6787-2efb-44a3-9eea-eef698b7daec" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Infrastructure/Common.Logging/Common.Logging.csproj" Id="76022c1c-cc24-48f1-babc-c4234ded73ca" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Infrastructure/Infrastructure.Messages/Infrastructure.Messages.csproj" Id="e2891676-9514-415c-97f3-0a5b0946eb90" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Basket/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Basket/Basket.API/Basket.API.csproj" Id="647e41c3-96f9-4caf-afe1-2b092e08ae7f" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Basket/Basket.Application/Basket.Application.csproj" Id="a6998365-2857-4b01-8cae-8f45f45b3c8c" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Basket/Basket.Domain/Basket.Domain.csproj" Id="731bc5ad-bc0f-4fc6-b526-a04cc23465af" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Basket/Basket.Infrastructure/Basket.Infrastructure.csproj" Id="9bfb50eb-e1a8-4159-9182-61094823fb09" />
+  </Folder>
+  <Folder Name="/src/Services/Catalog/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Catalog/Catalog.API/Catalog.API.csproj" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Catalog/Catalog.Application/Catalog.Application.csproj" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Catalog/Catalog.Domain/Catalog.Domain.csproj" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Catalog/Catalog.Infrastructure/Catalog.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Currency/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Currency/Currency.API/Currency.API.csproj" Id="ef739995-5ee2-43ca-a31f-61942a0f969e" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Currency/Currency.Application/Currency.Application.csproj" Id="7487a961-366d-4174-8eb9-f193ff3dbade" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Currency/Currency.Domain/Currency.Domain.csproj" Id="af56c86d-4db0-44ab-a8a0-324491b02042" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Currency/Currency.Infrastructure/Currency.Infrastructure.csproj" Id="c2f57a0e-8f7f-4965-a7d5-ff33da6085a3" />
+  </Folder>
+  <Folder Name="/src/Services/Discount/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Discount/Discount.API/Discount.API.csproj" Id="0f6a47fc-fba4-4e11-8c72-3c3c7f9b9712" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Discount/Discount.Application/Discount.Application.csproj" Id="e8f87828-a1ee-4028-bced-0ab9b4abf898" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Discount/Discount.Domain/Discount.Domain.csproj" Id="af18625f-1bf9-4fe5-8863-e593faa35537" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Discount/Discount.Infrastructure/Discount.Infrastructure.csproj" Id="8b11532c-47d5-469c-a87a-11594b996ae8" />
+  </Folder>
+  <Folder Name="/src/Services/Identity/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Identity/Identity.API/Identity.API.csproj" Id="f8ed05b7-96a2-4174-bd37-12c15a0873b2" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Identity/Identity.Application/Identity.Application.csproj" Id="582772ac-9d72-4ca2-b6a8-2de2052deedd" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Identity/Identity.Domain/Identity.Domain.csproj" Id="5aba4b36-81a3-4bdd-9613-38e1cfec0902" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Identity/Identity.Infrastructure/Identity.Infrastructure.csproj" Id="8e2c6b40-2750-4ff9-93f2-35cf3948ad68" />
+  </Folder>
+  <Folder Name="/src/Services/Ordering/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Ordering/Ordering.API/Ordering.API.csproj" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Ordering/Ordering.Application/Ordering.Application.csproj" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Ordering/Ordering.Domain/Ordering.Domain.csproj" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Ordering/Ordering.Infrastructure/Ordering.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Payment/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Payment/Payment.API/Payment.API.csproj" Id="8e5367f8-9b6e-4846-a5a3-d93bf8746708" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Payment/Payment.Application/Payment.Application.csproj" Id="4ea7b860-8b24-476c-a141-8a64bbea617e" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Payment/Payment.Domain/Payment.Domain.csproj" Id="6cf53cf1-6723-4843-bb2e-ce1e655c63da" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Payment/Payment.Infrastructure/Payment.Infrastructure.csproj" Id="8322b91f-7631-4dbe-8efb-c18cb77fff08" />
+  </Folder>
+  <Folder Name="/src/Services/Reporting/">
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Reporting/Reporting.API/Reporting.API.csproj" Id="84f5621f-160e-46d1-9188-6308b2f5d400" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Reporting/Reporting.Application/Reporting.Application.csproj" Id="709614e0-d2a6-4769-a4fe-77e5ae54ddb2" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Reporting/Reporting.Domain/Reporting.Domain.csproj" Id="3eb42d96-1ac5-44f0-8a18-f9d9d4f6b3f6" />
+    <Project Path="D:/Projects/ShopEcommerce/src/Services/Reporting/Reporting.Infrastructure/Reporting.Infrastructure.csproj" Id="9aa8b66b-ce90-4064-866d-abb4f234958b" />
+  </Folder>
+  <Project Path="D:/Projects/ShopEcommerce/docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>

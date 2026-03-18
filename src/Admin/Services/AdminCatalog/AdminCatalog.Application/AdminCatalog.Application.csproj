@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\Infrastructure\Infrastructure.Messages\Infrastructure.Messages.csproj" />
+    <ProjectReference Include="..\..\..\..\Services\Catalog\Catalog.Application\Catalog.Application.csproj" />
+    <ProjectReference Include="..\..\..\..\Services\Catalog\Catalog.Domain\Catalog.Domain.csproj" />
+    <ProjectReference Include="..\AdminCatalog.Domain\AdminCatalog.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

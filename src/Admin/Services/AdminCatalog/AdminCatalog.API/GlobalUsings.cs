@@ -1,0 +1,13 @@
+﻿global using AdminCatalog.Application.Extensions;
+global using AdminCatalog.Application.Features.UpdateProduct;
+global using AdminCatalog.Infrastructure.Events;
+global using AdminCatalog.Infrastructure.Extensions;
+global using Infrastructure.Messages.Events;
+global using Infrastructure.Messages.Interfaces;
+global using AdminCatalog.Application.Features.CreateProduct;
+global using AdminCatalog.Application.Features.DeleteProduct;
+global using AdminCatalog.Application.Features.GetBrands;
+global using AdminCatalog.Application.Features.GetById;
+global using AdminCatalog.Application.Features.GetProducts;
+global using MediatR;
+global using Microsoft.AspNetCore.Mvc;

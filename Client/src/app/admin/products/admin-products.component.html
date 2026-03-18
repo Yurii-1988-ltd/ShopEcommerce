@@ -1,0 +1,81 @@
+<div class="product-admin-container">
+  <div class="header">
+    <h2>Product Management</h2>
+    <button class="btn-add" (click)="openModal()">Add Product</button>
+  </div>
+
+  <!-- Фильтры -->
+  <div class="filters">
+    <input [(ngModel)]="search" placeholder="Search by name" (input)="applyFilters()">
+    <select [(ngModel)]="filterBrand" (change)="applyFilters()">
+      <option value="">All Brands</option>
+      <option *ngFor="let brand of brands" [value]="brand.id">{{brand.name}}</option>
+    </select>
+    <select [(ngModel)]="filterType" (change)="applyFilters()">
+      <option value="">All Types</option>
+      <option *ngFor="let type of types" [value]="type.id">{{type.name}}</option>
+    </select>
+  </div>
+
+  <!-- Таблица продуктов -->
+  <table class="product-table amazon-style">
+    <thead>
+    <tr>
+      <th>Image</th>
+      <th>Name</th>
+      <th>Brand</th>
+      <th>Type</th>
+      <th>Price</th>
+      <th>Currency</th>
+      <th>Status</th>
+      <th>Actions</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr *ngFor="let product of products">
+      <td><img [src]="product.imageFile" class="thumb"></td>
+      <td>{{product.name}}</td>
+      <td>{{product.brand.name}}</td>
+      <td>{{product.type.name}}</td>
+      <td>{{product.price | currency:product.currency}}</td>
+      <td>{{product.currency}}</td>
+      <td><span [ngClass]="getStatusClass(product.status)">{{product.status}}</span></td>
+      <td>
+        <button class="edit" (click)="openModal(product)">Edit</button>
+        <button class="delete" (click)="deleteProduct(product)">Delete</button>
+      </td>
+    </tr>
+    </tbody>
+  </table>
+
+  <!-- Пагинация -->
+  <div class="pagination">
+    <button (click)="prevPage()" [disabled]="pageIndex === 1">Prev</button>
+    <span>Page {{pageIndex}} / {{totalPages}}</span>
+    <button (click)="nextPage()" [disabled]="pageIndex === totalPages">Next</button>
+  </div>
+
+  <!-- Модальное окно -->
+  <div class="modal" *ngIf="modalOpen">
+    <div class="modal-content">
+      <h3>{{ editingProduct ? 'Edit Product' : 'Add Product' }}</h3>
+
+      <input [(ngModel)]="editingProduct.name" placeholder="Name">
+      <input [(ngModel)]="editingProduct.price" type="number" placeholder="Price">
+      <select [(ngModel)]="editingProduct.brand.id">
+        <option *ngFor="let brand of brands" [value]="brand.id">{{brand.name}}</option>
+      </select>
+      <select [(ngModel)]="editingProduct.type.id">
+        <option *ngFor="let type of types" [value]="type.id">{{type.name}}</option>
+      </select>
+      <textarea [(ngModel)]="editingProduct.description" placeholder="Description"></textarea>
+      <textarea [(ngModel)]="editingProduct.summary" placeholder="Summary"></textarea>
+      <input [(ngModel)]="editingProduct.imageFile" placeholder="Image URL">
+
+      <div class="modal-actions">
+        <button (click)="saveProduct()">Save</button>
+        <button (click)="closeModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
